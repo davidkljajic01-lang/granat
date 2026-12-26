@@ -45,6 +45,10 @@ h3 { font-size: 1.2rem; }
 .header { position: sticky; top: 0; z-index: 30; background: var(--black); color: var(--white); border-bottom: 1px solid var(--gold); }
 .header__in { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
 .logo { font: 600 1.6rem var(--serif); letter-spacing: .26em; text-decoration: none; margin: 0; }
+a.logo { display: inline-flex; align-items: center; gap: 20px; }
+.logo__mark { position: relative; isolation: isolate; display: grid; place-items: center; width: 32px; height: 32px; margin-left: 7px; font-size: 1.05rem; letter-spacing: 0; color: var(--gold); }
+.logo__mark::before, .logo__mark::after { content: ""; position: absolute; inset: 0; border: 1px solid #C9A24B8C; transform: rotate(45deg); }
+.logo__mark::after { inset: 6px; border-color: #C9A24B4D; }
 .burger { width: 44px; height: 44px; background: none; border: 0; cursor: pointer; }
 .burger span { display: block; width: 24px; height: 1px; margin: 6px auto; background: var(--gold); }
 .nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 18px; padding: 24px 20px; background: var(--black); border-bottom: 1px solid var(--gold); }
