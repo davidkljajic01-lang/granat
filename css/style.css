@@ -145,6 +145,7 @@ figcaption { color: var(--anthracite); font-size: .85rem; border-top: 1px solid 
 .footer nav a { display: block; text-decoration: none; padding: 3px 0; }
 .footer nav a:hover { color: var(--gold); }
 .footer__copy { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--anthracite); color: var(--grey); }
+.footer p a:hover { color: var(--gold); }
 
 /* Plutajući elementi */
 .wa { position: fixed; right: 16px; bottom: 90px; z-index: 20; width: 54px; height: 54px; display: grid; place-items: center; background: var(--gold); border: 1px solid var(--black); border-radius: 50%; }
