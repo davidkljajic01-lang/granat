@@ -39,6 +39,7 @@ h3 { font-size: 1.2rem; }
 .btn--dark { background: var(--black); color: var(--white); }
 .link { text-decoration-color: var(--gold); text-underline-offset: 6px; }
 .cta { text-align: center; margin: 56px 0 0; }
+.cta:has(#more[hidden]) { margin: 0; }
 
 /* Zaglavlje */
 .header { position: sticky; top: 0; z-index: 30; background: var(--black); color: var(--white); border-bottom: 1px solid var(--gold); }
