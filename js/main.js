@@ -115,7 +115,7 @@ const REVIEWS = stvarne.length ? stvarne : SAZECI;
     [...dots.children].forEach((d, n) => d.setAttribute("aria-current", n === at));
   };
   if (stvarne.length) {
-    $(".eyebrow", root).textContent = "Recenzije s Googlea s 4 i 5 zvjezdica";
+    $(".eyebrow", root).textContent = "Recenzije s Googlea";
     size(REVIEWS[0].text);
     $(".reviews__text", slide).textContent = REVIEWS[0].text;
     $(".reviews__by", slide).textContent = REVIEWS[0].by;
