@@ -28,7 +28,8 @@ h3 { font-size: 1.2rem; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 8px; top: 8px; z-index: 99; background: var(--white); padding: 8px 16px; }
 .eyebrow { font-size: .75rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; margin: 0 0 1rem; }
-.eyebrow::before { content: ""; display: inline-block; width: 36px; height: 1px; background: var(--gold); vertical-align: middle; margin-right: 12px; }
+.eyebrow::before, .eyebrow::after { content: ""; display: inline-block; width: 48px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); vertical-align: middle; margin-right: 12px; }
+.eyebrow::after { background: linear-gradient(90deg, var(--gold), transparent); margin: 0 0 0 calc(12px - .22em); }
 
 /* Gumbi i poveznice */
 .btn { display: inline-flex; justify-content: center; align-items: center; min-height: 48px; padding: 12px 26px; border: 1px solid var(--gold); border-radius: var(--radius); font: 600 .9rem var(--sans); letter-spacing: .03em; text-decoration: none; cursor: pointer; transition: background .25s, color .25s; }
