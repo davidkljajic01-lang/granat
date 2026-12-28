@@ -56,9 +56,9 @@ a.logo::after { background: linear-gradient(90deg, var(--gold), transparent); ma
 .logo__mark::after { inset: 6px; border-color: #C9A24B4D; }
 .burger { width: 44px; height: 44px; background: none; border: 0; cursor: pointer; }
 .burger span { display: block; width: 24px; height: 1px; margin: 6px auto; background: var(--gold); }
-.nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 18px; padding: 24px 20px; background: var(--black); border-bottom: 1px solid var(--gold); }
+.nav { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; gap: 4px; padding: 24px 20px; background: var(--black); border-bottom: 1px solid var(--gold); }
 .nav.is-open { display: flex; }
-.nav a:not(.btn) { text-decoration: none; font-size: .92rem; }
+.nav a:not(.btn) { position: relative; display: flex; align-items: center; min-height: 48px; text-decoration: none; font-size: .92rem; }
 .nav a:not(.btn):hover { color: var(--gold); }
 
 /* Hero */
@@ -186,7 +186,10 @@ body { padding-bottom: 70px; }
 @media (min-width: 1000px) {
   body { padding-bottom: 0; }
   .burger, .mobilebar { display: none; }
-  .nav { display: flex; position: static; flex-direction: row; align-items: center; gap: 30px; padding: 0; border: 0; }
+  .nav { display: flex; position: static; flex-direction: row; align-items: center; gap: 0; padding: 0; border: 0; }
+  .nav a:not(.btn) { justify-content: center; min-height: 56px; padding: 0 11px; }
+  .nav a:not(.btn) + a:not(.btn)::before { content: ""; position: absolute; left: 0; top: 10px; bottom: 10px; width: 1px; background: linear-gradient(180deg, transparent, var(--gold), transparent); }
+  .nav .btn { margin-left: 14px; }
   .cards--4 { grid-template-columns: repeat(4, 1fr); }
   .cards--5 { grid-template-columns: repeat(5, 1fr); }
   .gallery, .why { grid-template-columns: repeat(3, 1fr); }
@@ -196,3 +199,5 @@ body { padding-bottom: 70px; }
   .wa { bottom: 24px; }
   .cookie { bottom: 16px; }
 }
+
+@media (min-width: 1200px) { .nav a:not(.btn) { padding: 0 16px; } }
