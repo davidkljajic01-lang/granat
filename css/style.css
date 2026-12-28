@@ -45,7 +45,12 @@ h3 { font-size: 1.2rem; }
 .header { position: sticky; top: 0; z-index: 30; background: var(--black); color: var(--white); border-bottom: 1px solid var(--gold); }
 .header__in { display: flex; justify-content: space-between; align-items: center; min-height: 72px; }
 .logo { font: 600 1.6rem var(--serif); letter-spacing: .26em; text-decoration: none; margin: 0; }
-a.logo { display: inline-flex; align-items: center; gap: 20px; }
+a.logo { display: inline-flex; align-items: center; gap: 10px; }
+a.logo::before, a.logo::after { content: ""; width: 14px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+a.logo::after { background: linear-gradient(90deg, var(--gold), transparent); margin-left: -.26em; }
+@media (min-width: 600px) { a.logo { gap: 20px; } a.logo::before, a.logo::after { width: 40px; } }
+@media (min-width: 1000px) and (max-width: 1199px) { a.logo { gap: 12px; } a.logo::before, a.logo::after { display: none; } .header__in nav, .header__in nav a { white-space: nowrap; } }
+@media (min-width: 1200px) { a.logo::before, a.logo::after { width: 72px; } }
 .logo__mark { position: relative; isolation: isolate; display: grid; place-items: center; width: 32px; height: 32px; margin-left: 7px; font-size: 1.05rem; letter-spacing: 0; color: var(--gold); }
 .logo__mark::before, .logo__mark::after { content: ""; position: absolute; inset: 0; border: 1px solid #C9A24B8C; transform: rotate(45deg); }
 .logo__mark::after { inset: 6px; border-color: #C9A24B4D; }
